@@ -1,1 +1,63 @@
-
+This assignment 9 is for our final review, as long as that we learn such so much things like voidadd0ne, infile outfile, input output file and file close.
+1, B
+2, B *
+3, C *
+4, B*
+5, B
+6, C 1
+7, B 1
+8, C 1
+9, B 1
+10, B 1
+11, B
+12, B
+13, C
+14, B
+15, B
+16, C
+17, B
+18, B
+19, B
+20, B
+21, after the open();
+and add if (!inFile){
+cout << “Error opening file”;
+return 1;
+}
+int x;
+inFile >> x;
+cout << x;
+inFlie.close();
+22,
+because the cout <<” Total; “”>> total << endl;
+change to OutFile << “Total;” <<total << end;
+because cout it print out at output terminal there, but for the question is written in the inside
+of the txt and save the file and out.
+23,
+the sequence is important, because Alice 92, it means name have to be first and after that it
+would be scores, so while (inFile >> name >> score) {
+24,
+add the int x = 5, at the before int*p = &x; because int x = 5 have to know there is a variable
+in there and save in x, int*p; is for creat a pointer p, and add int*p = &x; for address the
+variable 5 after that cout << *p;
+25,because original first line code is double d = 3.14;
+and second line have to be double* p = &d;
+doesnt work for original code for “int” int is for integer whole number
+26, void addOne( int* x) {
+we already known address x = x+1 they need the deference of the n, but we dont seen the
+deference symbol in n so we need to add on addOne (&n);
+27, because cin is for the person who type in the keyboard at the terminal, and read the file it
+would be save more time, and avoid to make repeating mistake
+28, after infile the stuff u put in, int x … infile >> x …, inFile, close ();
+29, because while(inFile >> x) before have to set a int x, otherwise when the while try to
+read, but dont have to the int x, so they cant loop next time
+30,
+31,
+for the pointer variable, u could store memory variable address to another variable, instead
+of regular variable store a value.
+32,
+for the * is for the address the value, & it means deference the value, for the memory
+variable address to another variable.
+33,
+to prevent the code, make sure not crushout the function it just like if (!=...) cout… deference
+the unuseful pointer, and make sure code not come with logical error.
