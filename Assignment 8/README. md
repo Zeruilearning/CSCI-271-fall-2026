@@ -1,1 +1,73 @@
+The user types  20  then  Maya Rivera.  The program prints  Name:  with nothing after it.  (2 pts)
 
+ int age;
+string name;
+cin >> age;
+getline(cin, name);
+cout << "Name: " << name;
+ 
+Int age;
+String name;
+
+cin >> age;
+cin. ignore();
+getline(cin, name);
+
+cout << “Name: “ << name; 
+
+12.  The program will not compile.  (2 pts)
+string city = 'Boston';
+cout << city;
+
+String city = “Boston”;
+cout  << city;
+ 
+13.  The program should print 42 but will not compile.  (2 pts)
+
+ string a = "12", b = "30";
+int sum = a + b;
+cout << sum;
+
+string a = “12“, b = “30”;
+int sum = stoi(a) + stoi(b);
+cout << sum;
+
+ 
+Part C — Write each program (6 pts)
+14. Vowel Counter  ( 6 pts)
+Write a program that asks the user to enter a sentence (use getline), counts the vowels a, e, i, o, u (upper or lower case), and prints the count.
+Sample run:
+
+ 
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+
+    string sentence;
+    int count = 0;
+
+    cout << "Enter a string: ";
+    getline(cin, sentence);
+
+    for (int i = 0; i < sentence.length(); i++) {
+
+        if (sentence[i] == 'a' || sentence[i] == 'e' ||
+            sentence[i] == 'i' || sentence[i] == 'o' ||
+            sentence[i] == 'u' || sentence[i] == 'A' ||
+            sentence[i] == 'E' || sentence[i] == 'I' ||
+            sentence[i] == 'O' || sentence[i] == 'U') {
+
+            count++;
+        }
+    }
+
+    cout << "Number of vowels in the string: " << count << endl;
+
+    return 0;
+}
+
+ 
+
+ 
